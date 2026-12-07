@@ -33,16 +33,14 @@ RIB_Z0     = 26.0    # rib top height at x = -85
 YOKE_X, YOKE_Y = 92.0, -40.0
 YOKE_W, YOKE_DEPTH = 32.0, 18.0       # U opening for the grip
 
-# frame / shelf / rag bar
-FRAME_Y0, FRAME_Y1 = 5.0, D/2 - WALL - 0.6   # back half, inside the tray
-PANEL_T    = 4.0
-SHELF_T    = 4.0
-LIP_H      = 6.0
-TOP_Z      = MAX_H - TOP_CLEAR               # 188: top of shelf lip
-SHELF_Z1   = TOP_Z - LIP_H                   # shelf top surface
+# open-top cloth rack (v2: no shelf, cloth drapes over the bar from above)
+SPINE_Y1   = D/2 - WALL - 0.6    # back face of the spine (sits inside the tray back wall)
+SPINE_T    = 5.0
+SPINE_TOP  = 178.0               # well under MAX_H - TOP_CLEAR
+ARM_T      = 6.0
 ROD_D      = 12.0
-ROD_Y, ROD_Z = 38.0, 140.0
-PAD_Z      = FLOOR_HI + 1.0                  # flat tops of the frame pads
+ROD_Y, ROD_Z = 26.0, 164.0       # bar out in front of the spine, open above
+PAD_Z      = FLOOR_HI + 1.0      # flat tops of the spine pads
 PIN_D, PIN_H = 4.6, 6.0
 
 # spout
@@ -128,63 +126,56 @@ def base():
     return tray, yoke_info
 
 def pad_xy():
-    xs = (-(L/2 - WALL - 0.6 - PANEL_T/2 - 4), (L/2 - WALL - 0.6 - PANEL_T/2 - 4))
-    ys = (FRAME_Y0 + 8, FRAME_Y1 - 8)
-    return [(x, y) for x in xs for y in ys]
+    return [(x, SPINE_Y1 - 7) for x in (-100.0, -35.0, 35.0, 100.0)]
 
-# ------------------------------------------------------------------ 2. FRAME
+# ------------------------------------------------------------------ 2. RACK
 def frame():
-    xi = L/2 - WALL - 0.6                       # outer x of side panels
-    y0, y1 = FRAME_Y0, FRAME_Y1
-    z0 = PAD_Z
-    back = box(-xi, xi, y1-PANEL_T, y1, z0, SHELF_Z1)
-    sides = [box(-xi, -xi+PANEL_T, y0, y1, z0, SHELF_Z1), box(xi-PANEL_T, xi, y0, y1, z0, SHELF_Z1)]
-    shelf = box(-xi, xi, y0, y1, SHELF_Z1-SHELF_T, SHELF_Z1)
-    f = back.union(sides[0]).union(sides[1]).union(shelf)
-    # 45-degree lips (print on its back with no supports)
-    lip_front = (cq.Workplane("YZ").polyline([(y0, SHELF_Z1), (y0+LIP_H, SHELF_Z1), (y0, TOP_Z)]).close()
-                 .extrude(2*xi).translate((-xi, 0, 0)))
-    lip_back = box(-xi, xi, y1-3, y1, SHELF_Z1, TOP_Z)
-    lips_side = [box(-xi, -xi+3, y0, y1, SHELF_Z1, TOP_Z), box(xi-3, xi, y0, y1, SHELF_Z1, TOP_Z)]
-    f = f.union(lip_front).union(lip_back).union(lips_side[0]).union(lips_side[1])
-    # shelf drain holes along the back edge (drip behind the cloth into the tray)
-    for k in range(7):
-        x = -xi + 20 + k*(2*xi-40)/6
-        f = f.cut(cq.Workplane("XY").circle(3).extrude(20).translate((x, y1-PANEL_T-5, SHELF_Z1-15)))
-    # windows: back wall (bed face when printing) and side panels (hexagons = no bridging)
-    for cx in (-xi/2 - 4, xi/2 + 4):
-        win = (cq.Workplane("XZ").center(cx, (z0+SHELF_Z1)/2 + 12)
-               .rect(2*xi/2 - 30, SHELF_Z1 - z0 - 70).extrude(-20).translate((0, y1-10, 0)))
-        f = f.cut(win.edges("|Y").fillet(12))
-    hexw = (cq.Workplane("YZ").center((y0+y1)/2 - 4, 75).polygon(6, 46).extrude(L+10)
-            .translate((-L/2-5, 0, 0)))
-    f = f.cut(hexw)
-    # rod holes
-    f = f.cut(cq.Workplane("YZ").center(ROD_Y, ROD_Z).circle(ROD_D/2 + 0.25).extrude(L+10)
-              .translate((-L/2-5, 0, 0)))
-    # feet sockets for the base pins
+    """Back spine + two arms with open-top hooks for the cloth bar.
+    Prints lying on its back (spine face on the bed), no supports."""
+    xi = L/2 - WALL - 0.6
+    y1 = SPINE_Y1
+    y0 = y1 - SPINE_T
+    f = box(-xi, xi, y0, y1, PAD_Z, SPINE_TOP)
+    f = f.edges("|Y and >Z").fillet(6)
+    # windows in the spine (less plastic, lets the cloth breathe)
+    for cx in (-xi/2 - 2, xi/2 + 2):
+        win = box(cx - (xi/2 - 16), cx + (xi/2 - 16), y0 - 1, y1 + 1, 40, 140)
+        f = f.cut(win.edges("|Y").fillet(14))
+    # feet blocks over the base pins
     for (px, py) in pad_xy():
-        foot = box(px-7, px+7, py-7, py+7, z0, z0+10)
-        f = f.union(foot)
-        f = f.cut(cq.Workplane("XY").circle(PIN_D/2 + 0.25).extrude(PIN_H+1).translate((px, py, z0-0.5)))
+        f = f.union(box(px-7, px+7, py-7, y1, PAD_Z, PAD_Z + 12))
+        f = f.cut(cq.Workplane("XY").circle(PIN_D/2 + 0.25).extrude(PIN_H + 1)
+                  .translate((px, py, PAD_Z - 0.5)))
+    # arms (side plates) carrying the bar out in front of the spine
+    r = ROD_D/2
+    arm2d = [(y1, 96), (y1, SPINE_TOP), (ROD_Y + r + 5, ROD_Z + r + 6),
+             (ROD_Y - r - 5, ROD_Z + r + 2), (ROD_Y - r - 5, ROD_Z - r - 2),
+             (ROD_Y + 2, ROD_Z - r - 7), (y1 - 26, 96)]
+    for sx in (-1, 1):
+        x0 = xi - ARM_T if sx > 0 else -xi
+        arm = (cq.Workplane("YZ").polyline(arm2d).close().extrude(ARM_T).translate((x0, 0, 0)))
+        arm = arm.edges("|X").fillet(2.5)
+        f = f.union(arm)
+    # open-top hook: round seat + slot straight up, neck 0.8 mm narrower = gentle snap
+    seat = (cq.Workplane("YZ").center(ROD_Y, ROD_Z).circle(r + 0.3).extrude(2*xi + 10)
+            .translate((-xi - 5, 0, 0)))
+    neck = box(-xi - 5, xi + 5, ROD_Y - (r - 0.4), ROD_Y + (r - 0.4), ROD_Z, ROD_Z + 40)
+    f = f.cut(seat).cut(neck)
     return f
 
 # ------------------------------------------------------------------ 3. ROD
 def rod():
+    """Cloth bar: drops into the hooks; end caps sit outside the arms."""
     xi = L/2 - WALL - 0.6
-    length = 2*xi + 2*6
     r = ROD_D/2
-    prof = (cq.Workplane("YZ").center(ROD_Y, ROD_Z).circle(r).extrude(length)
-            .translate((-length/2, 0, 0)))
-    flat = box(-1e3, 1e3, -1e3, 1e3, -1e3, ROD_Z - r + 1.2)   # D-flat to print on
-    prof = prof.cut(flat)
-    # end caps (stop it sliding out)
+    flat = box(-1e3, 1e3, -1e3, 1e3, -1e3, ROD_Z - r + 1.0)   # D-flat to print on
+    body = (cq.Workplane("YZ").center(ROD_Y, ROD_Z).circle(r).extrude(2*xi + 1)
+            .translate((-xi - 0.5, 0, 0)))
     for s in (-1, 1):
-        cap = (cq.Workplane("YZ").center(ROD_Y, ROD_Z).circle(r + 3).extrude(4)
-               .translate(((xi + 2) if s > 0 else -(xi + 6), 0, 0)))
-        cap = cap.cut(flat)
-        prof = prof.union(cap)
-    return prof
+        x0 = (xi + 0.5) if s > 0 else -(xi + 3.5)
+        body = body.union(cq.Workplane("YZ").center(ROD_Y, ROD_Z).circle(r + 3).extrude(3)
+                          .translate((x0, 0, 0)))
+    return body.cut(flat)
 
 # ------------------------------------------------------------------ BUILD
 if __name__ == "__main__":
