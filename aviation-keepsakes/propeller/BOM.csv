@@ -1,0 +1,44 @@
+part_no,description,sub_assembly,process,material_or_spec,qty_per_unit,size_or_cut,buy_from,link,est_unit_cost_usd,notes
+FA-P-B01,Pylon fin,SA2,laser cut,C260 brass 0.250 in,1,DXF,OSH Cut or SendCutSend,https://oshcut.com,quote,Two tabs go into the foot slots and walnut mortises; bores to 6.6 mm for a 1/4 in brass tube bushing
+FA-P-B02,Pylon foot plate,SA2,laser cut,C260 brass 0.125 in,1,DXF,OSH Cut or SendCutSend,https://sendcutsend.com,quote,4 countersunk holes for #4 wood screws
+FA-P-B03,Gearbox side wheel (left; blind),SA3,laser cut,C260 brass 0.125 in,1,DXF,OSH Cut or SendCutSend,,quote,6 x M3 into heat-set inserts
+FA-P-B04,Gearbox side wheel (right; 14 mm hole),SA3,laser cut,C260 brass 0.125 in,1,DXF,OSH Cut or SendCutSend,,quote,The crank shaft passes through it
+FA-P-B05,Blade tip cap overlay,SA4,laser cut,C260 brass 0.040 in,6,DXF,OSH Cut or SendCutSend,,quote,2 per blade (front + back); CA or epoxy
+FA-P-B06,Hub plate rear (D-hole),SA4,laser cut,C260 brass 0.125 in,1,DXF,OSH Cut or SendCutSend,,quote,D-hole drives the prop from the shaft flat
+FA-P-B07,Hub plate front,SA4,laser cut,C260 brass 0.125 in,1,DXF,OSH Cut or SendCutSend,,quote,
+FA-P-B08,Crank arm (D-hole),SA5,laser cut,C260 brass 0.250 in,1,DXF,OSH Cut or SendCutSend,,quote,Tap the handle hole M5x0.8 (it is cut at 4.2 mm)
+FA-P-P01,Gearbox housing,SA3,3D print,PETG or PLA (bronze/dark brass),1,STL,your printer,,~1.50 filament,3 walls; 30% gyroid; print orientation already set in the STL
+FA-P-P02,Bevel pinion 15T m1.5,SA3,3D print,PETG (silk brass PLA OK),1,STL,your printer,,~0.20,0.12 mm layers; teeth up
+FA-P-P03,Bevel gear 30T m1.5,SA3,3D print,PETG (silk brass PLA OK),1,STL,your printer,,~0.40,0.12 mm layers; teeth up
+FA-P-P04,Crank spacer,SA5,3D print,PETG black,1,STL,your printer,,~0.05,
+FA-P-P05,Airliner model,SA6,3D print,resin (best) or PLA then gold paint / Rub n Buff,1,STL,your printer,,~0.50,Drill 2.4 mm for the display rod
+FA-P-W01,Runway base,SA1,wood,8/4 black walnut,1,280 x 135 x 44 mm finished (blank 12 x 6 in),Bell Forest Products / local yard,https://www.bellforestproducts.com,~10 (0.6 bf),12 deg side and back tapers + 45 deg front bevel on the table saw; laser-engrave the runway SVG
+FA-P-W02,Propeller blade,SA4,wood,4/4 walnut planed to 1/2 in (12.7 mm),3,1:1 template SVG (each blank ~5.5 x 1.25 in),Bell Forest / Ocooch,https://www.ocoochhardwoods.com,~2 each,Bandsaw to the template; sand the taper 12.7 to 6.5 mm by eye; 2 x 4.2 mm holes per root
+FA-P-W03,Crank handle,SA5,wood lathe (or print),walnut turning square 1 in,1,44 mm long x 18 mm dia,any,,~1,Turning drawing SVG; 5.5 mm bore through
+FA-P-X01,Runway marking fill,SA1,finish,Gold epoxy or Rub n Buff Gold Leaf,1,,Amazon,https://www.amazon.com/s?k=rub+n+buff+gold+leaf,~8 (lasts many units),Wipe into the 0.8 mm engraving then scrape flush
+FA-P-H01,Runway edge lights,SA1,hardware,#16 x 1/2 in solid brass escutcheon pins,26,13 pairs,Amazon / eBay (100 pack),https://www.amazon.com/s?k=%2316+x+1%2F2+solid+brass+escutcheon+pins,~0.05,Pre-drill 1.2 mm
+FA-P-H02,Nameplate,SA1,hardware,2 x 4 in engraved brass plate (black/gold),1,2 x 4 in,Amazon (custom engrave),https://www.amazon.com/dp/B09DCQYTGV,~10,Or engrave yourself with the plaque SVG
+FA-P-H03,Feet,SA1,hardware,3/4 in (19 mm) brass dome upholstery nails or brass furniture buttons,4,,Amazon,https://www.amazon.com/s?k=3%2F4+inch+brass+dome+upholstery+nails,~0.15,Or 19 mm self-adhesive felt pads
+FA-P-H04,Foot plate screws,SA2,hardware,#4 x 1/2 in brass flat-head wood screw,4,,Amazon / Home Depot,https://www.amazon.com/s?k=%234+x+1%2F2+brass+flat+head+wood+screws,~0.10,
+FA-P-H05,Bearings,SA3,hardware,608ZZ 8x22x7 mm,3,,Amazon (10 pack B002BBICBK),https://www.amazon.com/dp/B002BBICBK,~0.80,Press into the 22.2 mm seats; a dab of Loctite 641 if loose
+FA-P-H06,Prop shaft,SA3,hardware,8 mm 304 stainless rod,1,cut 106 mm; file a 0.5 mm flat for 30 mm on the hub end; drill & tap the front end 8-32 x 12 deep,Amazon uxcell 8 x 300 mm (B082ZNS5DD),https://www.amazon.com/dp/B082ZNS5DD,~1.50,One 300 mm rod gives the prop shaft + crank shaft
+FA-P-H07,Crank shaft,SA3,hardware,8 mm 304 stainless rod,1,cut 43 mm; file a flat full length,(same rod),,incl.,
+FA-P-H08,Saddle cross bolts,SA3,aircraft hardware,AN3-13A bolt (10-32 x 1-3/8 in),2,,Aircraft Spruce,https://www.aircraftspruce.com/catalog/pnpages/AN3-13A.php,~0.60,Grip matches the 24 mm saddle; AN3-12A works with a thin nut
+FA-P-H08a,Saddle nuts,SA3,aircraft hardware,AN365-1032A nylock (or a 10-32 brass acorn for looks),2,,Aircraft Spruce,https://www.aircraftspruce.com/catalog/pnpages/AN365-1032A.php,~0.36,
+FA-P-H08b,Saddle washers,SA3,aircraft hardware,AN960-10 washer,4,,Aircraft Spruce,https://www.aircraftspruce.com/catalog/pnpages/AN960-10.php,~0.10,
+FA-P-H09,Hub bolts,SA4,hardware,M4 x 25 brass slotted round/pan head,6,,Amazon,https://www.amazon.com/s?k=M4+x+25+brass+round+head+screw,~0.25,2 per blade root
+FA-P-H09a,Hub acorn nuts,SA4,hardware,M4 brass acorn (cap) nut,6,,Amazon (B07Z7H9YS2 or kit),https://www.amazon.com/s?k=M4+brass+acorn+nut,~0.20,
+FA-P-H10,Shaft collar (prop),SA4,hardware,8 mm bore collar 14-16 OD x 7-8 W with set screw,1,,Amazon uxcell 10 pack,https://www.amazon.com/s?k=uxcell+8mm+shaft+collar,~0.60,Black oxide looks best
+FA-P-H10a,Thrust shim,SA4,hardware,DIN 988 shim 8 x 14 x 0.5 mm,2,,Amazon (shim kit),https://www.amazon.com/s?k=DIN+988+shim+8x14,~0.10,Set gear end play
+FA-P-H11,Spinner,SA4,hardware,1-1/2 in solid brass mushroom knob (8-32 tapped),1,,Lowe's (Sumner Street / Baldwin 4494) or Home Depot Hickory P3053-PB (1-1/4 in),https://www.lowes.com/search?searchTerm=1-1%2F2+in+solid+brass+mushroom+knob,~5-12,
+FA-P-H12,Spinner stud + jam nut,SA4,hardware,8-32 brass threaded rod (or 8-32 x 1 in brass set screw) + 8-32 brass hex nut,1,cut 22 mm,nutty.com / Amazon,https://www.amazon.com/s?k=8-32+brass+threaded+rod,~0.50,Loctite 243 into the shaft
+FA-P-H13,Shaft collar (crank),SA5,hardware,8 mm bore collar,1,,(same 10 pack),,incl.,
+FA-P-H14,Handle axle bolt,SA5,hardware,M5 x 50 button head (brass or 304 SS),1,,Amazon,https://www.amazon.com/s?k=M5+x+50+button+head+stainless,~0.40,Threads into the arm; a nylon washer under the handle; Loctite 243
+FA-P-H15,Display rod,SA6,hardware,3/32 in brass rod (K&S 8163),1,cut 123 mm and bend to the drawing,K&S / hobby shop / Amazon,https://www.ksmetals.com,~1.50,
+FA-P-H16,Fin bushing,SA2,hardware,1/4 in OD brass tube (K&S 8131),1,cut 7 mm,K&S,https://www.ksmetals.com,~0.30,Optional wear sleeve
+FA-P-H17,Heat-set inserts,SA3,hardware,M3 brass heat-set insert (CNC Kitchen standard),14,,Prusa / CNC Kitchen,https://www.prusa3d.com/product/threaded-inserts-m3-standard-100-pcs/,~0.08,12 for the wheels + 2 for the gear set screws
+FA-P-H18,Wheel screws,SA3,hardware,M3 x 6 brass button/pan head,12,,Amazon,https://www.amazon.com/s?k=M3+x+6+brass+pan+head+screw,~0.08,
+FA-P-H19,Gear set screws,SA3,hardware,M3 x 6 cup-point set screw,2,,Amazon,https://www.amazon.com/s?k=M3+x+6+set+screw,~0.05,Land on the shaft flat
+FA-P-C01,Epoxy,all,consumable,5-minute clear epoxy,,,any,,~6,"Fin tabs, pylon foot, blade tip caps"
+FA-P-C02,Retaining compound,SA3,consumable,Loctite 641 (bearing) + 243 (threads),,,Amazon,,~10 (lasts),
+FA-P-C03,Wood finish,SA1/SA4,consumable,Danish oil or wipe-on poly,,,any,,~2 per unit,

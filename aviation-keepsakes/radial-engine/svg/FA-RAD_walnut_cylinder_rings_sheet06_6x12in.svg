@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150.40mm" height="302.80mm" viewBox="0 0 150.400 302.800">
+<!-- diode laser cut file, red hairline = cut -->
+<path d="M 33.000,41.861 A 20.0 20.0 0 1 1 15.000,41.861 L 15.000,35.113 A 14.3 14.3 0 1 0 33.000,35.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 76.000,41.861 A 20.0 20.0 0 1 1 58.000,41.861 L 58.000,35.113 A 14.3 14.3 0 1 0 76.000,35.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 119.000,41.861 A 20.0 20.0 0 1 1 101.000,41.861 L 101.000,35.113 A 14.3 14.3 0 1 0 119.000,35.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 33.000,84.861 A 20.0 20.0 0 1 1 15.000,84.861 L 15.000,78.113 A 14.3 14.3 0 1 0 33.000,78.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 76.000,84.861 A 20.0 20.0 0 1 1 58.000,84.861 L 58.000,78.113 A 14.3 14.3 0 1 0 76.000,78.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 119.000,84.861 A 20.0 20.0 0 1 1 101.000,84.861 L 101.000,78.113 A 14.3 14.3 0 1 0 119.000,78.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 33.000,127.861 A 20.0 20.0 0 1 1 15.000,127.861 L 15.000,121.113 A 14.3 14.3 0 1 0 33.000,121.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 76.000,127.861 A 20.0 20.0 0 1 1 58.000,127.861 L 58.000,121.113 A 14.3 14.3 0 1 0 76.000,121.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 119.000,127.861 A 20.0 20.0 0 1 1 101.000,127.861 L 101.000,121.113 A 14.3 14.3 0 1 0 119.000,121.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 33.000,170.861 A 20.0 20.0 0 1 1 15.000,170.861 L 15.000,164.113 A 14.3 14.3 0 1 0 33.000,164.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 76.000,170.861 A 20.0 20.0 0 1 1 58.000,170.861 L 58.000,164.113 A 14.3 14.3 0 1 0 76.000,164.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 119.000,170.861 A 20.0 20.0 0 1 1 101.000,170.861 L 101.000,164.113 A 14.3 14.3 0 1 0 119.000,164.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 33.000,213.861 A 20.0 20.0 0 1 1 15.000,213.861 L 15.000,207.113 A 14.3 14.3 0 1 0 33.000,207.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 76.000,213.861 A 20.0 20.0 0 1 1 58.000,213.861 L 58.000,207.113 A 14.3 14.3 0 1 0 76.000,207.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 119.000,213.861 A 20.0 20.0 0 1 1 101.000,213.861 L 101.000,207.113 A 14.3 14.3 0 1 0 119.000,207.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 33.000,256.861 A 20.0 20.0 0 1 1 15.000,256.861 L 15.000,250.113 A 14.3 14.3 0 1 0 33.000,250.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 76.000,256.861 A 20.0 20.0 0 1 1 58.000,256.861 L 58.000,250.113 A 14.3 14.3 0 1 0 76.000,250.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 119.000,256.861 A 20.0 20.0 0 1 1 101.000,256.861 L 101.000,250.113 A 14.3 14.3 0 1 0 119.000,250.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<text x="3.00" y="301.80" font-family="DejaVu Sans" font-size="2.6" text-anchor="start" fill="black">sheet 6/11 - 1/8 x 6 x 12 in walnut</text>
+</svg>

@@ -1,0 +1,52 @@
+part_no,description,sub_assembly,process,material_or_spec,qty_per_unit,size_or_cut,buy_from,link,est_unit_cost_usd,notes
+FA-R-B01,Master rod,SA5,laser cut,C260 brass 0.250 in,1,DXF,OSH Cut or SendCutSend,https://oshcut.com,quote,The big end takes a 608ZZ (Loctite 641); tap the 4 link-pin holes M3 (cut at 2.5 mm)
+FA-R-B02,Link rod,SA5,laser cut,C260 brass 0.125 in,4,DXF,OSH Cut or SendCutSend,https://sendcutsend.com,quote,Ream the ends to 4.0 mm for the brass sleeves
+FA-R-B03,Crank web,SA5,laser cut,C260 brass 0.250 in,2,DXF,OSH Cut or SendCutSend,,quote,D-holes for the shafts + crankpin
+FA-R-B04,Front spider (cylinder tie ring),SA3,laser cut,C260 brass 0.125 in,1,DXF,OSH Cut or SendCutSend,,quote,10 x M3 into heat-set inserts in the crankcase
+FA-R-B05,Hub plate rear (D-hole),SA6,laser cut,C260 brass 0.125 in,1,DXF,OSH Cut or SendCutSend,,quote,
+FA-R-B06,Hub plate front,SA6,laser cut,C260 brass 0.125 in,1,DXF,OSH Cut or SendCutSend,,quote,
+FA-R-B07,Rear crank arm (D-hole),SA7,laser cut,C260 brass 0.250 in,1,DXF,OSH Cut or SendCutSend,,quote,Tap the handle hole M5x0.8
+FA-R-B08,Cylinder base flange,SA4,laser cut,C260 brass 0.063 in,5,DXF,OSH Cut or SendCutSend,,quote,
+FA-R-B09,Cylinder band (barrel/head joint),SA4,laser cut,C260 brass 0.063 in,5,DXF,OSH Cut or SendCutSend,,quote,
+FA-R-B10,Prop tip cap overlay,SA6,laser cut,C260 brass 0.040 in,4,DXF,OSH Cut or SendCutSend,,quote,2 per blade tip
+FA-R-W04,Cylinder cooling fin ring OD56,SA4,laser cut wood,1/8 in walnut sheet,40,11 nested 6x12 in sheet SVGs (shared with W05-W07),Ocooch Hardwoods 1/8 x 6 x 12 walnut,https://www.ocoochhardwoods.com/detail/?i=18612wal,~3.36 per sheet (11 sheets),Diode or CO2 laser; stack on the 4 M3 studs; wood glue between layers optional
+FA-R-W05,Cylinder spacer ring OD40,SA4,laser cut wood,1/8 in walnut sheet,40,(sheets above),(same),,incl.,
+FA-R-W06,Head fin OD60,SA4,laser cut wood,1/8 in walnut sheet,25,(sheets above),(same),,incl.,
+FA-R-W07,Head spacer (solid),SA4,laser cut wood,1/8 in walnut sheet,20,(sheets above),(same),,incl.,
+FA-R-P01,Crankcase + accessory case + post block,SA3,3D print,wood-fill PLA walnut (or PETG),1,STL,your printer,,~3.00,4 walls; 25% gyroid; heat-set 30 x M3 + 2 x M6 nuts in the traps
+FA-R-P02,Nose case,SA3,3D print,wood-fill PLA walnut,1,STL,your printer,,~0.60,
+FA-R-P03,Piston,SA5,3D print,silk brass PLA or PETG,5,STL,your printer,,~0.10,0.12 mm layers; ream the pin hole 3.0 mm
+FA-R-P04a,Front shaft spacer 14 mm,SA5,3D print,PETG black,1,STL,your printer,,~0.02,
+FA-R-P04b,Crankpin spacer 5 mm,SA5,3D print,PETG black,1,STL,your printer,,~0.02,
+FA-R-P06,Rear crank spacer,SA7,3D print,PETG black,1,STL,your printer,,~0.02,
+FA-R-P05,GA single aircraft,SA8,3D print,resin or PLA then gold finish,1,STL,your printer,,~0.40,Drill 2.4 mm for the display rod
+FA-R-W01,Runway base,SA1,wood,8/4 black walnut,1,280 x 135 x 44 mm finished,Bell Forest Products / local yard,https://www.bellforestproducts.com,~10 (0.6 bf),Same base as the propeller; post holes 12.9 mm x 6 deep + M6 through holes counterbored below
+FA-R-W02,Two-blade propeller,SA6,wood,4/4 walnut planed to 1/2 in,1,1:1 template SVG (blank ~10 x 1.5 in),Bell Forest / Ocooch,https://www.ocoochhardwoods.com,~3,Bandsaw + sand; 4 x 4.2 mm hub holes
+FA-R-W03,Crank handle,SA7,wood lathe (or print),walnut turning square 1 in,1,44 mm x 18 mm dia,any,,~1,Same handle as the propeller
+FA-R-X01,Runway marking fill,SA1,finish,Gold epoxy or Rub n Buff Gold Leaf,1,,Amazon,https://www.amazon.com/s?k=rub+n+buff+gold+leaf,shared,
+FA-R-H01,Runway edge lights,SA1,hardware,#16 x 1/2 in solid brass escutcheon pins,26,13 pairs,Amazon / eBay (100 pack),https://www.amazon.com/s?k=%2316+x+1%2F2+solid+brass+escutcheon+pins,~0.05,
+FA-R-H02,Nameplate,SA1,hardware,2 x 4 in engraved brass plate,1,,Amazon,https://www.amazon.com/dp/B09DCQYTGV,~10,
+FA-R-H03,Feet,SA1,hardware,3/4 in brass dome upholstery nails or 19 mm felt pads,4,,Amazon,https://www.amazon.com/s?k=3%2F4+inch+brass+dome+upholstery+nails,~0.15,
+FA-R-H04,Engine mount posts,SA2,hardware,1/2 in OD x 0.014 in wall brass tube (K&S 8139),2,cut 2 x 120 mm (one 12 in tube),K&S Metals,https://www.ksmetals.com,~8 per 12 in tube,
+FA-R-H05,Post tie rods,SA2,hardware,M6 stainless threaded rod,2,cut 2 x 166 mm,Lowe's / Amazon (M6 x 300 mm),https://www.amazon.com/s?k=M6+x+300mm+stainless+threaded+rod,~1.50,M6 nut in the crankcase trap above; M6 nut + washer in the base counterbore below
+FA-R-H05a,Tie-rod nuts + washers,SA2,hardware,M6 hex nut + M6 flat washer (304),4+2,,Amazon / hardware store,,~0.10,
+FA-R-H06,Spider screws,SA3,hardware,M3 x 8 brass button/pan head,10,,Amazon,https://www.amazon.com/s?k=M3+x+8+brass+pan+head+screw,~0.08,
+FA-R-H07,Main bearings,SA3,hardware,608ZZ 8x22x7 mm,3,,Amazon (10 pack B002BBICBK),https://www.amazon.com/dp/B002BBICBK,~0.80,
+FA-R-H08,Cylinder studs,SA4,hardware,M3 brass threaded rod,20,cut 20 x 92 mm (8 x 250 mm rods),Amazon uxcell M3 x 250 brass (B01LJPUMHK; 2 pack),https://www.amazon.com/dp/B01LJPUMHK,~0.45,Screw into the crankcase heat-set inserts
+FA-R-H09,Cylinder cap nuts,SA4,hardware,M3 brass acorn nut,20,,Amazon (brass acorn kit),https://www.amazon.com/s?k=M3+brass+acorn+nut,~0.10,
+FA-R-H10,Crankpin,SA5,hardware,8 mm 304 stainless rod,1,cut 26 mm; flat both ends,uxcell 8 x 300 mm (B082ZNS5DD),https://www.amazon.com/dp/B082ZNS5DD,shared rod,
+FA-R-H11,Master rod bearing,SA5,hardware,608ZZ,1,,(same 10 pack),,~0.80,
+FA-R-H12,Link pins,SA5,hardware,M3 x 10 brass/SS button head,4,,Amazon,https://www.amazon.com/s?k=M3+x+10+button+head+brass,~0.08,Through the 4 mm sleeve into the tapped master rod; Loctite 222
+FA-R-H12a,Link pin sleeves,SA5,hardware,4 mm OD brass tube (K&S 9822),4,cut 4 x 3.2 mm,K&S,https://www.ksmetals.com,~0.10,Sleeve length = link thickness + 0.05 so the link swings free
+FA-R-H13,Wrist pins,SA5,hardware,3 x 25 mm stainless dowel pin (or 3 mm rod cut 26 mm),5,,Amazon (dowel pin kit),https://www.amazon.com/s?k=3mm+x+25mm+dowel+pin+stainless,~0.10,
+FA-R-H14,Main shafts (front + rear),SA5,hardware,8 mm 304 stainless rod,2,cut front 51 mm + rear 64 mm; file flats; tap the front end 8-32,(same rod),,shared,
+FA-R-H15,Hub bolts,SA6,hardware,M4 x 25 brass round head,4,,Amazon,https://www.amazon.com/s?k=M4+x+25+brass+round+head+screw,~0.25,
+FA-R-H15a,Hub acorn nuts,SA6,hardware,M4 brass acorn nut,4,,Amazon,https://www.amazon.com/s?k=M4+brass+acorn+nut,~0.20,
+FA-R-H16,Shaft collar (front),SA6,hardware,8 mm bore collar,1,,Amazon uxcell 10 pack,https://www.amazon.com/s?k=uxcell+8mm+shaft+collar,~0.60,
+FA-R-H17,Spinner,SA6,hardware,1-1/4 in solid brass mushroom knob 8-32 (Hickory P3053-PB),1,,Home Depot,https://www.homedepot.com/s/P3053-PB,~5,
+FA-R-H18,Spinner stud + nut,SA6,hardware,8-32 brass threaded rod + brass hex nut,1,cut 22 mm,nutty.com / Amazon,https://www.amazon.com/s?k=8-32+brass+threaded+rod,~0.50,
+FA-R-H19,Handle axle bolt,SA7,hardware,M5 x 50 button head,1,,Amazon,https://www.amazon.com/s?k=M5+x+50+button+head+stainless,~0.40,
+FA-R-H20,Shaft collar (rear),SA7,hardware,8 mm bore collar,1,,(same 10 pack),,incl.,
+FA-R-H21,Display rod,SA8,hardware,3/32 in brass rod (K&S 8163),1,cut 116 mm and bend,K&S,https://www.ksmetals.com,~1.50,
+FA-R-H22,Heat-set inserts,SA3/SA4,hardware,M3 brass heat-set insert,30,,Prusa / CNC Kitchen 100 pack,https://www.prusa3d.com/product/threaded-inserts-m3-standard-100-pcs/,~0.08,20 cylinder studs + 10 spider
+FA-R-C01,Epoxy + wood glue + Loctite 641/222/243 + Danish oil,all,consumable,,,,any,,~2 per unit,

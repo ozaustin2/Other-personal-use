@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150.40mm" height="302.80mm" viewBox="0 0 150.400 302.800">
+<!-- diode laser cut file, red hairline = cut -->
+<circle cx="34.00" cy="34.00" r="30.00" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="17.74" cy="17.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="17.74" cy="50.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="50.26" cy="17.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="50.26" cy="50.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="97.00" cy="34.00" r="30.00" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="80.74" cy="17.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="80.74" cy="50.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="113.26" cy="17.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="113.26" cy="50.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="34.00" cy="97.00" r="30.00" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="17.74" cy="80.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="17.74" cy="113.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="50.26" cy="80.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="50.26" cy="113.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="97.00" cy="97.00" r="30.00" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="80.74" cy="80.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="80.74" cy="113.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="113.26" cy="80.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="113.26" cy="113.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="34.00" cy="160.00" r="30.00" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="17.74" cy="143.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="17.74" cy="176.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="50.26" cy="143.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="50.26" cy="176.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="97.00" cy="160.00" r="30.00" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="80.74" cy="143.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="80.74" cy="176.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="113.26" cy="143.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="113.26" cy="176.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="34.00" cy="223.00" r="30.00" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="17.74" cy="206.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="17.74" cy="239.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="50.26" cy="206.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="50.26" cy="239.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="97.00" cy="223.00" r="30.00" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="80.74" cy="206.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="80.74" cy="239.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="113.26" cy="206.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="113.26" cy="239.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<text x="3.00" y="301.80" font-family="DejaVu Sans" font-size="2.6" text-anchor="start" fill="black">sheet 8/11 - 1/8 x 6 x 12 in walnut</text>
+</svg>

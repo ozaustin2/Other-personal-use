@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101.60mm" height="50.80mm" viewBox="0 0 101.60 50.80">
+<!-- 2 x 4 in plaque blank. Filled black = laser-ablate. Edit the text, keep sizes. -->
+<polygon points="96.60,0.00 96.60,2.25 99.35,2.25 99.35,5.00 101.60,5.00 0.00,5.00 2.25,5.00 2.25,2.25 5.00,2.25 5.00,0.00 5.00,50.80 5.00,48.55 2.25,48.55 2.25,45.80 0.00,45.80 101.60,45.80 99.35,45.80 99.35,48.55 96.60,48.55 96.60,50.80" fill="none" stroke="red" stroke-width="0.2"/>
+<polygon points="93.85,3.05 93.85,5.03 96.44,5.03 96.44,7.45 98.55,7.45 3.05,7.45 5.16,7.45 5.16,5.03 7.75,5.03 7.75,3.05 7.75,47.75 7.75,45.77 5.16,45.77 5.16,43.35 3.05,43.35 98.55,43.35 96.44,43.35 96.44,45.77 93.85,45.77 93.85,47.75" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M 46.60,6.10 L 31.60,4.90 L 32.80,6.65 L 46.60,6.90 Z" fill="#000"/>
+<path d="M 46.60,7.35 L 34.00,6.40 L 35.20,7.90 L 46.60,8.15 Z" fill="#000"/>
+<path d="M 46.60,8.60 L 36.40,7.90 L 37.60,9.15 L 46.60,9.40 Z" fill="#000"/>
+<path d="M 46.60,9.85 L 38.80,9.40 L 40.00,10.40 L 46.60,10.65 Z" fill="#000"/>
+<path d="M 46.60,11.10 L 41.20,10.90 L 42.40,11.65 L 46.60,11.90 Z" fill="#000"/>
+<path d="M 55.00,6.10 L 70.00,4.90 L 68.80,6.65 L 55.00,6.90 Z" fill="#000"/>
+<path d="M 55.00,7.35 L 67.60,6.40 L 66.40,7.90 L 55.00,8.15 Z" fill="#000"/>
+<path d="M 55.00,8.60 L 65.20,7.90 L 64.00,9.15 L 55.00,9.40 Z" fill="#000"/>
+<path d="M 55.00,9.85 L 62.80,9.40 L 61.60,10.40 L 55.00,10.65 Z" fill="#000"/>
+<path d="M 55.00,11.10 L 60.40,10.90 L 59.20,11.65 L 55.00,11.90 Z" fill="#000"/>
+<path d="M 47.20,4.30 L 54.40,4.30 L 54.40,9.10 Q 54.20,12.10 50.80,13.30 Q 47.40,12.10 47.20,9.10 Z" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="50.8" y="22.5" font-family="DejaVu Serif" font-weight="bold" font-size="5.6" text-anchor="middle">CAPTAIN FIRST "CALLSIGN" LAST</text>
+<text x="50.8" y="29.5" font-family="DejaVu Serif" font-size="3.6" text-anchor="middle">35 YEARS OF SERVICE • AIRLINE NAME</text>
+<text x="50.8" y="35.0" font-family="DejaVu Serif" font-size="3.6" text-anchor="middle">1991 – 2026 • 22,000 FLIGHT HOURS</text>
+<text x="50.8" y="40.8" font-family="DejaVu Serif" font-style="italic" font-size="3.3" text-anchor="middle">“Final Approach • Blue Skies and Tailwinds”</text>
+</svg>

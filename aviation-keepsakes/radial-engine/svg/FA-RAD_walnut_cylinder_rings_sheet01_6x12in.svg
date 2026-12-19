@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150.40mm" height="302.80mm" viewBox="0 0 150.400 302.800">
+<!-- diode laser cut file, red hairline = cut -->
+<path d="M 41.000,58.514 A 28.0 28.0 0 1 1 23.000,58.514 L 23.000,43.113 A 14.3 14.3 0 1 0 41.000,43.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="15.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="48.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="15.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="48.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 100.000,58.514 A 28.0 28.0 0 1 1 82.000,58.514 L 82.000,43.113 A 14.3 14.3 0 1 0 100.000,43.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="15.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="48.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="15.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="48.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 41.000,117.514 A 28.0 28.0 0 1 1 23.000,117.514 L 23.000,102.113 A 14.3 14.3 0 1 0 41.000,102.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="74.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="107.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="74.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="107.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 100.000,117.514 A 28.0 28.0 0 1 1 82.000,117.514 L 82.000,102.113 A 14.3 14.3 0 1 0 100.000,102.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="74.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="107.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="74.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="107.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 41.000,176.514 A 28.0 28.0 0 1 1 23.000,176.514 L 23.000,161.113 A 14.3 14.3 0 1 0 41.000,161.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="133.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="166.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="133.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="166.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 100.000,176.514 A 28.0 28.0 0 1 1 82.000,176.514 L 82.000,161.113 A 14.3 14.3 0 1 0 100.000,161.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="133.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="166.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="133.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="166.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 41.000,235.514 A 28.0 28.0 0 1 1 23.000,235.514 L 23.000,220.113 A 14.3 14.3 0 1 0 41.000,220.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="192.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="225.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="192.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="225.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 100.000,235.514 A 28.0 28.0 0 1 1 82.000,235.514 L 82.000,220.113 A 14.3 14.3 0 1 0 100.000,220.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="192.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="225.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="192.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="225.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 41.000,294.514 A 28.0 28.0 0 1 1 23.000,294.514 L 23.000,279.113 A 14.3 14.3 0 1 0 41.000,279.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="251.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="15.74" cy="284.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="251.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="48.26" cy="284.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<path d="M 100.000,294.514 A 28.0 28.0 0 1 1 82.000,294.514 L 82.000,279.113 A 14.3 14.3 0 1 0 100.000,279.113 Z" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="251.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="74.74" cy="284.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="251.74" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<circle cx="107.26" cy="284.26" r="1.65" fill="none" stroke="red" stroke-width="0.1"/>
+<text x="3.00" y="301.80" font-family="DejaVu Sans" font-size="2.6" text-anchor="start" fill="black">sheet 1/11 - 1/8 x 6 x 12 in walnut</text>
+</svg>
